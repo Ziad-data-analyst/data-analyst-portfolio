@@ -38,3 +38,4 @@ My goal is to become a professional Data Analyst and help businesses make better
 ## 📫 Contact
 - GitHub: [https://github.com/Ziad-data-analyst/data-analyst-portfolio]
 - LinkedIn: [www.linkedin.com/in/ziadhaidar]
+ 
